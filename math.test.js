@@ -7,7 +7,7 @@ const {addition,sub,mul,div}= require('./math');
 //     expect(add(10,20)).toBe(30);
 // })
 test('checking the addition function',()=>{
-    expect(addition(10,20)).toBe(40);
+    expect(addition(10,20)).toBe(30);
 })
 
 
